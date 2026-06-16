@@ -1,0 +1,6 @@
+{
+  "name": "BGMI Gun Stats",
+  "description": "Complete statistics, comparison, and AI tactical insights for all weapons in Battlegrounds Mobile India (BGMI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
